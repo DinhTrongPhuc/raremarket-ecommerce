@@ -1,0 +1,108 @@
+.sell-page {
+  min-height: 100vh;
+  padding: 2rem 0;
+  background:
+    radial-gradient(circle at top left, rgba(0, 123, 255, 0.12), transparent 28%),
+    linear-gradient(180deg, #f6f8fb 0%, #eef3f8 100%);
+}
+
+.sell-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(20, 40, 80, 0.08);
+}
+
+.sell-heading {
+  margin-bottom: 2rem;
+}
+
+.sell-heading p {
+  margin: 0 0 0.5rem;
+  color: #4b6584;
+  font-weight: 600;
+}
+
+.sell-heading h1 {
+  margin: 0;
+}
+
+.sell-form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.sell-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.sell-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.sell-form label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.sell-form input,
+.sell-form select,
+.sell-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d5dce5;
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  font: inherit;
+}
+
+.sell-form textarea {
+  resize: vertical;
+}
+
+.sell-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.sell-link {
+  color: #4b6584;
+  text-decoration: none;
+}
+
+.sell-actions button {
+  border: none;
+  border-radius: 6px;
+  background: #0b74de;
+  color: #fff;
+  padding: 0.9rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sell-actions button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+@media (max-width: 768px) {
+  .sell-shell {
+    padding: 1.25rem;
+  }
+
+  .sell-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sell-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+}
