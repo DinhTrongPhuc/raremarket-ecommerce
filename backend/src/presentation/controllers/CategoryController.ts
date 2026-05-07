@@ -1,6 +1,6 @@
 import { Request, Response } from "express";
-import { ListCategoriesUseCase } from "@application/use_cases/CategoryUseCases";
-import { CategoryRepository } from "@infrastructure/persistence/repositories/CategoryRepository";
+import { ListCategoriesUseCase } from "./../../application/use_cases/CategoryUseCases";
+import { CategoryRepository } from "./../../infrastructure/persistence/repositories/CategoryRepository";
 
 const categoryRepository = new CategoryRepository();
 

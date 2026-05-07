@@ -1,6 +1,6 @@
 import dotenv from "dotenv";
-import { DatabaseService } from "@infrastructure/services";
-import { CategoryModel } from "@infrastructure/persistence/schemas";
+import { DatabaseService } from "../infrastructure/services/index.js";
+import { CategoryModel } from "../infrastructure/persistence/schemas.js";
 
 dotenv.config();
 

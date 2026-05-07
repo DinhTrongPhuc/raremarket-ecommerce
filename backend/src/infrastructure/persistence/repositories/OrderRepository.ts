@@ -1,6 +1,6 @@
-import { OrderModel, IOrderDocument } from "../schemas";
-import { IOrderRepository } from "@domain/interfaces";
-import { Order } from "@domain/entities";
+import { OrderModel, IOrderDocument } from "../schemas.js";
+import { IOrderRepository } from "../../../domain/interfaces/index.js";
+import { Order } from "../../../domain/entities/index.js";
 
 export class OrderRepository implements IOrderRepository {
   async create(data: Partial<Order>): Promise<Order> {

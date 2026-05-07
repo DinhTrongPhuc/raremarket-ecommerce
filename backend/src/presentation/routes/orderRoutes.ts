@@ -1,6 +1,6 @@
 import { Router } from "express";
-import { orderController } from "@presentation/controllers/OrderController";
-import { authenticateToken } from "@presentation/middleware";
+import { orderController } from "../controllers/OrderController.js";
+import { authenticateToken } from "../middleware/index.js";
 
 const router = Router();
 

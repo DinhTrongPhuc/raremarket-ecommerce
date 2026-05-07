@@ -3,10 +3,10 @@ import {
   CreateUserUseCase,
   LoginUseCase,
   GetUserUseCase,
-} from "@application/use_cases/UserUseCases";
-import { UserRepository } from "@infrastructure/persistence/repositories/UserRepository";
-import { TokenService, ValidationService } from "@infrastructure/services";
-import { CreateUserDTO, LoginDTO } from "@application/dtos";
+} from "../../application/use_cases/UserUseCases.js";
+import { UserRepository } from "../../infrastructure/persistence/repositories/UserRepository.js";
+import { TokenService, ValidationService } from "../../infrastructure/services/index.js";
+import { CreateUserDTO, LoginDTO } from "../../application/dtos/index.js";
 
 const userRepository = new UserRepository();
 const tokenService = new TokenService();

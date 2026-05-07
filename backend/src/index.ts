@@ -1,16 +1,22 @@
-import express from "express";
 import dotenv from "dotenv";
+dotenv.config();
+
+import express from "express";
 import cors from "cors";
 import helmet from "helmet";
-import { DatabaseService } from "@infrastructure/services";
-import { errorHandler, notFoundHandler } from "@presentation/middleware";
-import authRoutes from "@presentation/routes/authRoutes";
-import productRoutes from "@presentation/routes/productRoutes";
-import orderRoutes from "@presentation/routes/orderRoutes";
-import categoryRoutes from "@presentation/routes/categoryRoutes";
-import reviewRoutes from "@presentation/routes/reviewRoutes";
+import { DatabaseService } from "./infrastructure/services/index.js";
+import {
+  errorHandler,
+  notFoundHandler,
+} from "./presentation/middleware/index.js";
+import authRoutes from "./presentation/routes/authRoutes.js";
+import productRoutes from "./presentation/routes/productRoutes.js";
+import orderRoutes from "./presentation/routes/orderRoutes.js";
+import paymentRoutes from "./presentation/routes/paymentRoutes.js";
+import categoryRoutes from "./presentation/routes/categoryRoutes.js";
+import reviewRoutes from "./presentation/routes/reviewRoutes.js";
 
-dotenv.config();
+console.log("Starting RareMarket Backend...");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -31,6 +37,7 @@ app.use(express.urlencoded({ limit: "50mb", extended: true }));
 app.use("/api/auth", authRoutes);
 app.use("/api/products", productRoutes);
 app.use("/api/orders", orderRoutes);
+app.use("/api/payments", paymentRoutes);
 app.use("/api/categories", categoryRoutes);
 app.use("/api/reviews", reviewRoutes);
 

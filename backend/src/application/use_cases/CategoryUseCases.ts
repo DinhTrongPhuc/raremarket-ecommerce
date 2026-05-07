@@ -1,6 +1,6 @@
-import { CategoryResponseDTO } from "@application/dtos";
-import { IUseCase } from "@domain/interfaces";
-import { CategoryRepository } from "@infrastructure/persistence/repositories/CategoryRepository";
+import { CategoryResponseDTO } from "./";
+import { IUseCase } from "./";
+import { CategoryRepository } from "./../../infrastructure/persistence/repositories/CategoryRepository";
 
 export class ListCategoriesUseCase
   implements IUseCase<void, CategoryResponseDTO[]>

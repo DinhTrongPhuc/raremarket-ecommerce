@@ -1,6 +1,6 @@
-import { UserRepository } from "@infrastructure/persistence/repositories/UserRepository";
-import { CreateUserDTO, UserResponseDTO } from "@application/dtos";
-import { IUseCase } from "@domain/interfaces";
+import { UserRepository } from "./../../infrastructure/persistence/repositories/UserRepository";
+import { CreateUserDTO, UserResponseDTO } from "./";
+import { IUseCase } from "./";
 import bcrypt from "bcrypt";
 import { v4 as uuidv4 } from "uuid";
 

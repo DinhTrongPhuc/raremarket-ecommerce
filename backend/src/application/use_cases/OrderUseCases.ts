@@ -1,10 +1,10 @@
-import { OrderRepository } from "@infrastructure/persistence/repositories/OrderRepository";
+import { OrderRepository } from "./../../infrastructure/persistence/repositories/OrderRepository";
 import {
   CreateOrderDTO,
   UpdateOrderDTO,
   OrderResponseDTO,
-} from "@application/dtos";
-import { IUseCase } from "@domain/interfaces";
+} from "./";
+import { IUseCase } from "./";
 import { v4 as uuidv4 } from "uuid";
 
 export class CreateOrderUseCase implements IUseCase<

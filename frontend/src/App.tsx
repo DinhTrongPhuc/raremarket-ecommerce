@@ -15,6 +15,7 @@ import { Login, Register } from "@pages/Auth";
 import { Cart } from "@pages/Cart";
 import { Checkout } from "@pages/Checkout";
 import { Orders } from "@pages/Orders";
+import { PaymentResult } from "@pages/PaymentResult";
 import { ProductDetail } from "@pages/ProductDetail";
 import { SellProduct } from "@pages/SellProduct";
 import { ROUTES } from "@utils/constants";
@@ -64,7 +65,11 @@ function App() {
             <Route
               path={ROUTES.SELL_PRODUCT}
               element={
-                isAuthenticated ? <SellProduct /> : <Navigate to={ROUTES.LOGIN} />
+                isAuthenticated ? (
+                  <SellProduct />
+                ) : (
+                  <Navigate to={ROUTES.LOGIN} />
+                )
               }
             />
             <Route
@@ -79,6 +84,7 @@ function App() {
                 isAuthenticated ? <Checkout /> : <Navigate to={ROUTES.LOGIN} />
               }
             />
+            <Route path={ROUTES.PAYMENT_RESULT} element={<PaymentResult />} />
             <Route
               path={ROUTES.ORDERS}
               element={

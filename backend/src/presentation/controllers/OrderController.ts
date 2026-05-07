@@ -4,10 +4,10 @@ import {
   GetOrderUseCase,
   GetUserOrdersUseCase,
   UpdateOrderUseCase,
-} from "@application/use_cases/OrderUseCases";
-import { OrderRepository } from "@infrastructure/persistence/repositories/OrderRepository";
-import { ProductRepository } from "@infrastructure/persistence/repositories/ProductRepository";
-import { CreateOrderDTO, UpdateOrderDTO } from "@application/dtos";
+} from "./../../application/use_cases/OrderUseCases";
+import { OrderRepository } from "./../../infrastructure/persistence/repositories/OrderRepository";
+import { ProductRepository } from "./../../infrastructure/persistence/repositories/ProductRepository";
+import { CreateOrderDTO, UpdateOrderDTO } from "./";
 
 const orderRepository = new OrderRepository();
 const productRepository = new ProductRepository();

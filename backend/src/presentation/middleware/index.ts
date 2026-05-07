@@ -1,5 +1,5 @@
 import { Request, Response, NextFunction } from "express";
-import { TokenService } from "@infrastructure/services";
+import { TokenService } from "../../infrastructure/services/index.js";
 
 declare global {
   namespace Express {

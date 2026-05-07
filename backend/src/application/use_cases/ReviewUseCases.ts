@@ -1,9 +1,9 @@
 import {
   CreateReviewDTO,
   ReviewResponseDTO,
-} from "@application/dtos";
-import { IUseCase } from "@domain/interfaces";
-import { ReviewRepository } from "@infrastructure/persistence/repositories/ReviewRepository";
+} from "./";
+import { IUseCase } from "./";
+import { ReviewRepository } from "./../../infrastructure/persistence/repositories/ReviewRepository";
 import { v4 as uuidv4 } from "uuid";
 
 export class CreateReviewUseCase

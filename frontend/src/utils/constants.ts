@@ -11,6 +11,7 @@ export const ROUTES = {
   SELL_PRODUCT: "/sell",
   CART: "/cart",
   CHECKOUT: "/checkout",
+  PAYMENT_RESULT: "/payment-result",
   ORDERS: "/orders",
   ORDER_DETAIL: "/orders/:id",
   PROFILE: "/profile",

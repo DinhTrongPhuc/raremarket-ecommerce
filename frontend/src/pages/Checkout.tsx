@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "@hooks/useAuth";
 import { useCart } from "@hooks/useCart";
 import { orderService } from "@services/orderService";
+import { paymentService } from "@services/paymentService";
 import { showError, showSuccess } from "@components/Toast";
 import { formatPrice } from "@utils/helpers";
 import { ROUTES } from "@utils/constants";
@@ -58,6 +59,16 @@ export const Checkout: FC = () => {
     setIsSubmitting(true);
 
     try {
+      if (paymentMethod === "momo" || paymentMethod === "zalopay") {
+        const response = await paymentService.createPayment(paymentMethod, {
+          items: cart.items,
+          shippingAddress: shippingAddress.trim(),
+        });
+
+        window.location.href = response.paymentUrl;
+        return;
+      }
+
       await Promise.all(
         cart.items.map((item) =>
           orderService.create({
@@ -112,10 +123,16 @@ export const Checkout: FC = () => {
                 <option value="cash_on_delivery">Cash on Delivery</option>
                 <option value="bank_transfer">Bank Transfer</option>
                 <option value="credit_card">Credit Card</option>
+                <option value="momo">Momo</option>
+                <option value="zalopay">ZaloPay</option>
               </select>
             </div>
 
-            <button type="submit" className="place-order-btn" disabled={isSubmitting}>
+            <button
+              type="submit"
+              className="place-order-btn"
+              disabled={isSubmitting}
+            >
               {isSubmitting ? "Placing Order..." : "Place Order"}
             </button>
           </form>

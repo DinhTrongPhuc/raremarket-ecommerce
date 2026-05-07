@@ -1,11 +1,11 @@
-import { ProductRepository } from "@infrastructure/persistence/repositories/ProductRepository";
+import { ProductRepository } from "./../../infrastructure/persistence/repositories/ProductRepository";
 import {
   CreateProductDTO,
   UpdateProductDTO,
   ProductResponseDTO,
   ProductsFilterDTO,
-} from "@application/dtos";
-import { IUseCase } from "@domain/interfaces";
+} from "./";
+import { IUseCase } from "./";
 import { v4 as uuidv4 } from "uuid";
 
 export class CreateProductUseCase implements IUseCase<

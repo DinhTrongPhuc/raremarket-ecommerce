@@ -2,9 +2,9 @@ import { Request, Response } from "express";
 import {
   CreateReviewUseCase,
   ListProductReviewsUseCase,
-} from "@application/use_cases/ReviewUseCases";
-import { ProductRepository } from "@infrastructure/persistence/repositories/ProductRepository";
-import { ReviewRepository } from "@infrastructure/persistence/repositories/ReviewRepository";
+} from "./../../application/use_cases/ReviewUseCases";
+import { ProductRepository } from "./../../infrastructure/persistence/repositories/ProductRepository";
+import { ReviewRepository } from "./../../infrastructure/persistence/repositories/ReviewRepository";
 
 const reviewRepository = new ReviewRepository();
 const productRepository = new ProductRepository();

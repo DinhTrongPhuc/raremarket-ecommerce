@@ -4,14 +4,14 @@ import {
   GetProductUseCase,
   ListProductsUseCase,
   UpdateProductUseCase,
-} from "@application/use_cases/ProductUseCases";
-import { ProductRepository } from "@infrastructure/persistence/repositories/ProductRepository";
+} from "./../../application/use_cases/ProductUseCases";
+import { ProductRepository } from "./../../infrastructure/persistence/repositories/ProductRepository";
 import {
   CreateProductDTO,
   UpdateProductDTO,
   ProductsFilterDTO,
-} from "@application/dtos";
-import { CategoryRepository } from "@infrastructure/persistence/repositories/CategoryRepository";
+} from "./";
+import { CategoryRepository } from "./../../infrastructure/persistence/repositories/CategoryRepository";
 
 const productRepository = new ProductRepository();
 const categoryRepository = new CategoryRepository();

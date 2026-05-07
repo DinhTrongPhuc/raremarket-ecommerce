@@ -1,6 +1,6 @@
-import { Category } from "@domain/entities";
-import { ICategoryRepository } from "@domain/interfaces";
-import { CategoryModel, ICategoryDocument } from "../schemas";
+import { CategoryModel, ICategoryDocument } from "../schemas.js";
+import { ICategoryRepository } from "../../../domain/interfaces/index.js";
+import { Category } from "../../../domain/entities/index.js";
 
 export class CategoryRepository implements ICategoryRepository {
   async create(data: Partial<Category>): Promise<Category> {

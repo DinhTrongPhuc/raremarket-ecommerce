@@ -1,6 +1,6 @@
-import { Review } from "@domain/entities";
-import { IReviewRepository } from "@domain/interfaces";
-import { IReviewDocument, ReviewModel } from "../schemas";
+import { IReviewDocument, ReviewModel } from "../schemas.js";
+import { IReviewRepository } from "../../../domain/interfaces/index.js";
+import { Review } from "../../../domain/entities/index.js";
 
 export class ReviewRepository implements IReviewRepository {
   async create(data: Partial<Review>): Promise<Review> {

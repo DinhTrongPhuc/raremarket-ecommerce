@@ -1,7 +1,7 @@
 import dotenv from "dotenv";
 import bcrypt from "bcrypt";
-import { DatabaseService } from "@infrastructure/services";
-import { ProductModel, UserModel } from "@infrastructure/persistence/schemas";
+import { DatabaseService } from "../infrastructure/services/index.js";
+import { ProductModel, UserModel } from "../infrastructure/persistence/schemas.js";
 
 dotenv.config();
 

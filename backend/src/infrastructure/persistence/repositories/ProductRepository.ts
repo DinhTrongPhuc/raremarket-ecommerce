@@ -1,6 +1,6 @@
-import { ProductModel, IProductDocument } from "../schemas";
-import { IProductRepository } from "@domain/interfaces";
-import { Product } from "@domain/entities";
+import { ProductModel, IProductDocument } from "../schemas.js";
+import { IProductRepository } from "../../../domain/interfaces/index.js";
+import { Product } from "../../../domain/entities/index.js";
 
 export class ProductRepository implements IProductRepository {
   async create(data: Partial<Product>): Promise<Product> {

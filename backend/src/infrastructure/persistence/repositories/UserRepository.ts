@@ -1,6 +1,6 @@
-import { UserModel, IUserDocument } from "../schemas";
-import { IUserRepository } from "@domain/interfaces";
-import { User } from "@domain/entities";
+import { UserModel, IUserDocument } from "../schemas.js";
+import { IUserRepository } from "../../../domain/interfaces/index.js";
+import { User } from "../../../domain/entities/index.js";
 import { v4 as uuidv4 } from "uuid";
 
 export class UserRepository implements IUserRepository {
